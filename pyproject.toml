@@ -1,0 +1,23 @@
+[project]
+name = "myllm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.13.0",
+    "datasets>=4.8.4",
+    "numpy>=2.4.3",
+    "torch>=2.11.0",
+    "tokenizers>=0.21.0",
+    "transformers>=5.4.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+
